@@ -1,0 +1,4 @@
+h,sans panne,biais,derive,gel
+5.0,alarme tardive,delai 2,delai 2,delai 6
+10.0,alarme tardive,delai 4,delai 4,delai 9
+20.0,RAS,delai 9,delai 9,non detectee

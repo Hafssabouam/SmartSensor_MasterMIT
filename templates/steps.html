@@ -1,0 +1,4 @@
+{% extends "base.html" %}{% block content %}
+<section class="panel"><h2>Démarche scientifique</h2><label>Étape <select id="step">{% for label in steps %}<option value="{{ loop.index }}">{{ label }}</option>{% endfor %}</select></label><p id="step-note"></p><div id="files" class="file-list"></div></section>
+<section class="panel" id="preview-panel" hidden><h2 id="preview-title">Aperçu</h2><div id="preview"></div></section>
+{% endblock %}

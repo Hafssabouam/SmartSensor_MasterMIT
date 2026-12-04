@@ -1,0 +1,7 @@
+{
+  "R_min": 0.9,
+  "RMSE_max": 0.3,
+  "gain_min": 1.05,
+  "biais_norm_max": 0.2,
+  "niveau_haut": 1.3
+}

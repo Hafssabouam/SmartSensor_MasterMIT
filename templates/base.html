@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% if project %}{{ project.title }} · {% endif %}SmartSensor</title>
+<link rel="stylesheet" href="/static/css/app.css">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<script defer src="/assets/plotly.js"></script><script defer src="/static/js/app.js"></script></head>
+<body data-project="{{ key|default('') }}" data-page="{{ page|default('home') }}">
+<div class="app-shell">
+<aside class="sidebar"><a class="brand" href="/"><span class="logo">∿</span><span>SmartSensor<small>ENSAM Casablanca</small></span></a>
+<nav aria-label="Projets"><a href="/" {% if not key %}aria-current="page"{% endif %}>⌂ &nbsp; Accueil</a>
+<p>PROJETS</p>{% for id, item in projects.items() %}<a href="/projects/{{ id }}" {% if id == key %}aria-current="page"{% endif %}>{{ item.icon }} &nbsp; {{ item.title }}</a>{% endfor %}</nav>
+<div class="aside-foot">Master · Capteurs logiciels</div></aside>
+<main class="app-main"><header class="top"><span>Intelligent Soft Sensing Platform</span><span>ENSAM Casablanca</span></header>
+<div class="content">{% if project %}<div class="project-head"><div class="symbol">{{ project.icon }}</div><div><h1>{{ project.title }}</h1><p>{{ project.description }}</p></div></div>
+<nav class="tabs" aria-label="Sections du projet">{% for id, label in pages.items() %}<a href="/projects/{{ key }}/{{ id }}" {% if id == page %}aria-current="page"{% endif %}>{{ label }}</a>{% endfor %}</nav>{% endif %}
+<p id="error" class="error" role="alert" hidden></p>
+{% block content %}{% endblock %}</div></main>
+</div>
+</body></html>

@@ -1,0 +1,7 @@
+Cible,Modele,RMSE_validation,Retenu
+ace_conc,Linear Regression,0.2994388991923299,False
+ace_conc,Random Forest,0.1075048836100016,False
+ace_conc,"MLP (32, 16)",0.08939178182647183,True
+eth_conc,Linear Regression,0.36314765130630455,False
+eth_conc,Random Forest,0.20795379468098726,False
+eth_conc,"MLP (32, 16)",0.18761816367696146,True

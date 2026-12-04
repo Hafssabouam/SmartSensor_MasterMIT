@@ -1,0 +1,1155 @@
+{
+  "dataset": {
+    "fichier": "Hiba_Temperature_Modulation_Simplifie.xlsx",
+    "feuille": "Donnees_Soft_Sensor",
+    "lignes": 19708,
+    "colonnes": [
+      "Date_heure",
+      "Jour_experience",
+      "Partition_chronologique",
+      "Time (s)",
+      "CO (ppm)",
+      "Humidity (%r.h.)",
+      "Temperature (C)",
+      "Flow rate (mL/min)",
+      "Heater voltage (V)",
+      "R1 (MOhm)",
+      "R2 (MOhm)",
+      "R3 (MOhm)",
+      "R4 (MOhm)",
+      "R5 (MOhm)",
+      "R6 (MOhm)",
+      "R7 (MOhm)",
+      "R8 (MOhm)",
+      "R9 (MOhm)",
+      "R10 (MOhm)",
+      "R11 (MOhm)",
+      "R12 (MOhm)",
+      "R13 (MOhm)",
+      "R14 (MOhm)"
+    ],
+    "cible": "CO (ppm)",
+    "unite_cible": "ppm",
+    "pas_nominal_s": 60,
+    "pas_median_s": 59.99,
+    "ruptures_internes": 0
+  },
+  "partitions": [
+    {
+      "Partition_chronologique": "Train",
+      "lignes": 13795,
+      "debut": "2016-09-30T20:37:47.965",
+      "fin": "2016-10-11T14:01:02.087",
+      "jours": 10,
+      "part (%)": 69.99695555104526
+    },
+    {
+      "Partition_chronologique": "Validation",
+      "lignes": 2956,
+      "debut": "2016-10-11T14:02:02.014",
+      "fin": "2016-10-14T20:01:29.088",
+      "jours": 3,
+      "part (%)": 14.998985183681754
+    },
+    {
+      "Partition_chronologique": "Test",
+      "lignes": 2957,
+      "debut": "2016-10-14T20:02:28.913",
+      "fin": "2016-10-17T06:52:00.981",
+      "jours": 2,
+      "part (%)": 15.004059265272986
+    }
+  ],
+  "nettoyage": {
+    "bilan_train": [
+      {
+        "Variable": "CO (ppm)",
+        "3 sigma": 0,
+        "Hampel global": 0,
+        "Hampel glissant": 0,
+        "Supprimées": 0,
+        "Réparées": 0,
+        "NaN restants": 0
+      },
+      {
+        "Variable": "R1 (MOhm)",
+        "3 sigma": 349,
+        "Hampel global": 1031,
+        "Hampel glissant": 3,
+        "Supprimées": 0,
+        "Réparées": 0,
+        "NaN restants": 0
+      },
+      {
+        "Variable": "R2 (MOhm)",
+        "3 sigma": 387,
+        "Hampel global": 1029,
+        "Hampel glissant": 3,
+        "Supprimées": 0,
+        "Réparées": 0,
+        "NaN restants": 0
+      },
+      {
+        "Variable": "R3 (MOhm)",
+        "3 sigma": 297,
+        "Hampel global": 927,
+        "Hampel glissant": 3,
+        "Supprimées": 0,
+        "Réparées": 0,
+        "NaN restants": 0
+      },
+      {
+        "Variable": "R4 (MOhm)",
+        "3 sigma": 121,
+        "Hampel global": 322,
+        "Hampel glissant": 0,
+        "Supprimées": 0,
+        "Réparées": 0,
+        "NaN restants": 0
+      },
+      {
+        "Variable": "R5 (MOhm)",
+        "3 sigma": 132,
+        "Hampel global": 363,
+        "Hampel glissant": 1,
+        "Supprimées": 0,
+        "Réparées": 0,
+        "NaN restants": 0
+      },
+      {
+        "Variable": "R6 (MOhm)",
+        "3 sigma": 188,
+        "Hampel global": 665,
+        "Hampel glissant": 2,
+        "Supprimées": 0,
+        "Réparées": 0,
+        "NaN restants": 0
+      },
+      {
+        "Variable": "R7 (MOhm)",
+        "3 sigma": 142,
+        "Hampel global": 429,
+        "Hampel glissant": 1,
+        "Supprimées": 0,
+        "Réparées": 0,
+        "NaN restants": 0
+      },
+      {
+        "Variable": "R8 (MOhm)",
+        "3 sigma": 13,
+        "Hampel global": 6,
+        "Hampel glissant": 0,
+        "Supprimées": 0,
+        "Réparées": 0,
+        "NaN restants": 0
+      },
+      {
+        "Variable": "R9 (MOhm)",
+        "3 sigma": 25,
+        "Hampel global": 19,
+        "Hampel glissant": 0,
+        "Supprimées": 0,
+        "Réparées": 0,
+        "NaN restants": 0
+      },
+      {
+        "Variable": "R10 (MOhm)",
+        "3 sigma": 5,
+        "Hampel global": 1,
+        "Hampel glissant": 0,
+        "Supprimées": 0,
+        "Réparées": 0,
+        "NaN restants": 0
+      },
+      {
+        "Variable": "R11 (MOhm)",
+        "3 sigma": 9,
+        "Hampel global": 3,
+        "Hampel glissant": 0,
+        "Supprimées": 0,
+        "Réparées": 0,
+        "NaN restants": 0
+      },
+      {
+        "Variable": "R12 (MOhm)",
+        "3 sigma": 11,
+        "Hampel global": 1,
+        "Hampel glissant": 0,
+        "Supprimées": 0,
+        "Réparées": 0,
+        "NaN restants": 0
+      },
+      {
+        "Variable": "R13 (MOhm)",
+        "3 sigma": 16,
+        "Hampel global": 3,
+        "Hampel glissant": 0,
+        "Supprimées": 0,
+        "Réparées": 0,
+        "NaN restants": 0
+      },
+      {
+        "Variable": "R14 (MOhm)",
+        "3 sigma": 1,
+        "Hampel global": 0,
+        "Hampel glissant": 0,
+        "Supprimées": 0,
+        "Réparées": 0,
+        "NaN restants": 0
+      },
+      {
+        "Variable": "Flow rate (mL/min)",
+        "3 sigma": 9,
+        "Hampel global": 650,
+        "Hampel glissant": 431,
+        "Supprimées": 0,
+        "Réparées": 0,
+        "NaN restants": 0
+      }
+    ],
+    "politique": "Invalidités objectives seulement"
+  },
+  "regresseurs": {
+    "retards": {
+      "R1 (MOhm)": [
+        0
+      ],
+      "R2 (MOhm)": [
+        0
+      ],
+      "R3 (MOhm)": [
+        0
+      ],
+      "R4 (MOhm)": [
+        0
+      ],
+      "R5 (MOhm)": [
+        0
+      ],
+      "R6 (MOhm)": [
+        0
+      ],
+      "R7 (MOhm)": [
+        0
+      ],
+      "R8 (MOhm)": [
+        0
+      ],
+      "R9 (MOhm)": [
+        0
+      ],
+      "R10 (MOhm)": [
+        0
+      ],
+      "R11 (MOhm)": [
+        0
+      ],
+      "R12 (MOhm)": [
+        0
+      ],
+      "R13 (MOhm)": [
+        0
+      ],
+      "R14 (MOhm)": [
+        0
+      ]
+    },
+    "pertes_structurelles": [
+      {
+        "Retard (échantillons)": 0,
+        "Train": 0,
+        "Validation": 0,
+        "Test": 0
+      },
+      {
+        "Retard (échantillons)": 1,
+        "Train": 10,
+        "Validation": 3,
+        "Test": 2
+      },
+      {
+        "Retard (échantillons)": 2,
+        "Train": 20,
+        "Validation": 6,
+        "Test": 4
+      },
+      {
+        "Retard (échantillons)": 3,
+        "Train": 30,
+        "Validation": 9,
+        "Test": 6
+      },
+      {
+        "Retard (échantillons)": 4,
+        "Train": 40,
+        "Validation": 12,
+        "Test": 8
+      },
+      {
+        "Retard (échantillons)": 5,
+        "Train": 50,
+        "Validation": 15,
+        "Test": 10
+      },
+      {
+        "Retard (échantillons)": 6,
+        "Train": 60,
+        "Validation": 18,
+        "Test": 12
+      },
+      {
+        "Retard (échantillons)": 7,
+        "Train": 70,
+        "Validation": 21,
+        "Test": 14
+      },
+      {
+        "Retard (échantillons)": 8,
+        "Train": 80,
+        "Validation": 24,
+        "Test": 16
+      },
+      {
+        "Retard (échantillons)": 9,
+        "Train": 90,
+        "Validation": 27,
+        "Test": 18
+      },
+      {
+        "Retard (échantillons)": 10,
+        "Train": 100,
+        "Validation": 30,
+        "Test": 20
+      },
+      {
+        "Retard (échantillons)": 11,
+        "Train": 110,
+        "Validation": 33,
+        "Test": 22
+      },
+      {
+        "Retard (échantillons)": 12,
+        "Train": 120,
+        "Validation": 36,
+        "Test": 24
+      },
+      {
+        "Retard (échantillons)": 13,
+        "Train": 130,
+        "Validation": 39,
+        "Test": 26
+      },
+      {
+        "Retard (échantillons)": 14,
+        "Train": 140,
+        "Validation": 42,
+        "Test": 28
+      },
+      {
+        "Retard (échantillons)": 15,
+        "Train": 150,
+        "Validation": 45,
+        "Test": 30
+      }
+    ]
+  },
+  "lineaire": {
+    "train_validation": [
+      {
+        "Partition": "Train",
+        "R": 0.946087250035754,
+        "R2": 0.895081084680216,
+        "RMSE (ppm)": 2.080980286947454,
+        "MAE (ppm)": 1.502016739558366,
+        "Biais (ppm)": -1e-15,
+        "Effectif": 13795,
+        "Prédictions négatives": 822,
+        "Prédictions négatives (%)": 5.958680681406307,
+        "CO estimé min (ppm)": -7.876929535523513,
+        "CO estimé max (ppm)": 20.947266942882678
+      },
+      {
+        "Partition": "Validation",
+        "R": 0.920427065701431,
+        "R2": 0.835609663820451,
+        "RMSE (ppm)": 2.609270625816734,
+        "MAE (ppm)": 1.832664394746692,
+        "Biais (ppm)": -0.476478875898144,
+        "Effectif": 2956,
+        "Prédictions négatives": 62,
+        "Prédictions négatives (%)": 2.097428958051421,
+        "CO estimé min (ppm)": -3.925293826538195,
+        "CO estimé max (ppm)": 20.12322272059281
+      }
+    ],
+    "coefficients": [
+      {
+        "Terme": "Constante",
+        "Coefficient": 23.38910238953334
+      },
+      {
+        "Terme": "R1 (MOhm)(k-0)",
+        "Coefficient": 0.883207080886596
+      },
+      {
+        "Terme": "R2 (MOhm)(k-0)",
+        "Coefficient": -1.124724292852668
+      },
+      {
+        "Terme": "R3 (MOhm)(k-0)",
+        "Coefficient": 0.48345788508416
+      },
+      {
+        "Terme": "R4 (MOhm)(k-0)",
+        "Coefficient": 0.33699432000224
+      },
+      {
+        "Terme": "R5 (MOhm)(k-0)",
+        "Coefficient": -0.608615796089966
+      },
+      {
+        "Terme": "R6 (MOhm)(k-0)",
+        "Coefficient": 0.279904180950654
+      },
+      {
+        "Terme": "R7 (MOhm)(k-0)",
+        "Coefficient": 0.088938349128092
+      },
+      {
+        "Terme": "R8 (MOhm)(k-0)",
+        "Coefficient": 0.253033481467318
+      },
+      {
+        "Terme": "R9 (MOhm)(k-0)",
+        "Coefficient": 0.783134250755348
+      },
+      {
+        "Terme": "R10 (MOhm)(k-0)",
+        "Coefficient": 0.408181498197681
+      },
+      {
+        "Terme": "R11 (MOhm)(k-0)",
+        "Coefficient": -0.084464221984113
+      },
+      {
+        "Terme": "R12 (MOhm)(k-0)",
+        "Coefficient": -1.116307059156868
+      },
+      {
+        "Terme": "R13 (MOhm)(k-0)",
+        "Coefficient": -0.8922113529138
+      },
+      {
+        "Terme": "R14 (MOhm)(k-0)",
+        "Coefficient": -0.025670518663617
+      }
+    ]
+  },
+  "mlp": {
+    "hyperparametres": {
+      "activation": "tanh",
+      "alpha": 0.0001,
+      "batch_size": 64,
+      "beta_1": 0.9,
+      "beta_2": 0.999,
+      "early_stopping": false,
+      "epsilon": 1e-08,
+      "hidden_layer_sizes": [
+        5
+      ],
+      "learning_rate": "constant",
+      "learning_rate_init": 0.004,
+      "loss": "squared_error",
+      "max_fun": 15000,
+      "max_iter": 200,
+      "momentum": 0.9,
+      "n_iter_no_change": 10,
+      "nesterovs_momentum": true,
+      "power_t": 0.5,
+      "random_state": 42,
+      "shuffle": true,
+      "solver": "adam",
+      "tol": 0.0001,
+      "validation_fraction": 0.1,
+      "verbose": false,
+      "warm_start": false,
+      "epoques_max": 400,
+      "patience": 40,
+      "seuil_patience_mse_normalisee": 1e-05,
+      "meilleure_epoque": 4,
+      "epoques_executees": 44,
+      "parametres_ajustes": 81,
+      "tailles_comparees": [
+        5,
+        10,
+        15,
+        20,
+        30
+      ]
+    },
+    "comparatif_train_validation": [
+      {
+        "Modèle": "Linéaire",
+        "Partition": "Train",
+        "R": 0.946087250035754,
+        "R2": 0.895081084680216,
+        "RMSE (ppm)": 2.080980286947454,
+        "MAE (ppm)": 1.502016739558366,
+        "Biais (ppm)": -1e-15,
+        "Prédictions négatives": 822,
+        "Prédictions négatives (%)": 5.958680681406307,
+        "CO estimé min (ppm)": -7.876929535523513,
+        "Réduction RMSE (%)": null
+      },
+      {
+        "Modèle": "Linéaire",
+        "Partition": "Validation",
+        "R": 0.920427065701431,
+        "R2": 0.835609663820451,
+        "RMSE (ppm)": 2.609270625816734,
+        "MAE (ppm)": 1.832664394746692,
+        "Biais (ppm)": -0.476478875898144,
+        "Prédictions négatives": 62,
+        "Prédictions négatives (%)": 2.097428958051421,
+        "CO estimé min (ppm)": -3.925293826538195,
+        "Réduction RMSE (%)": null
+      },
+      {
+        "Modèle": "MLP",
+        "Partition": "Train",
+        "R": 0.958086353238988,
+        "R2": 0.917643037771448,
+        "RMSE (ppm)": 1.843704134898756,
+        "MAE (ppm)": 1.151109862115058,
+        "Biais (ppm)": -0.059725575419863,
+        "Prédictions négatives": 442,
+        "Prédictions négatives (%)": 3.204059441826749,
+        "CO estimé min (ppm)": -2.856268647790506,
+        "Réduction RMSE (%)": 11.402133577956853
+      },
+      {
+        "Modèle": "MLP",
+        "Partition": "Validation",
+        "R": 0.941524704933078,
+        "R2": 0.879543214878158,
+        "RMSE (ppm)": 2.233554826288,
+        "MAE (ppm)": 1.521618936143444,
+        "Biais (ppm)": -0.052646374326444,
+        "Prédictions négatives": 15,
+        "Prédictions négatives (%)": 0.50744248985115,
+        "CO estimé min (ppm)": -0.822656341043562,
+        "Réduction RMSE (%)": 14.399265289361473
+      }
+    ],
+    "architectures_validation": [
+      {
+        "Neurones": 5,
+        "R": 0.941524704933078,
+        "R2": 0.879543214878158,
+        "RMSE (ppm)": 2.233554826288,
+        "MAE (ppm)": 1.521618936143444,
+        "Biais (ppm)": -0.052646374326444,
+        "Paramètres": 81,
+        "Meilleure époque": 4,
+        "Époques exécutées": 44
+      },
+      {
+        "Neurones": 10,
+        "R": 0.933020436162323,
+        "R2": 0.859927976165924,
+        "RMSE (ppm)": 2.408555649893157,
+        "MAE (ppm)": 1.652564532414568,
+        "Biais (ppm)": -0.236696600297717,
+        "Paramètres": 161,
+        "Meilleure époque": 5,
+        "Époques exécutées": 45
+      },
+      {
+        "Neurones": 15,
+        "R": 0.933685021241939,
+        "R2": 0.86062134059784,
+        "RMSE (ppm)": 2.40258701118109,
+        "MAE (ppm)": 1.660458357607545,
+        "Biais (ppm)": -0.2285869997544,
+        "Paramètres": 241,
+        "Meilleure époque": 3,
+        "Époques exécutées": 43
+      },
+      {
+        "Neurones": 20,
+        "R": 0.939672993290724,
+        "R2": 0.869921442688173,
+        "RMSE (ppm)": 2.321046488918618,
+        "MAE (ppm)": 1.615291955999666,
+        "Biais (ppm)": -0.132125937275004,
+        "Paramètres": 321,
+        "Meilleure époque": 2,
+        "Époques exécutées": 42
+      },
+      {
+        "Neurones": 30,
+        "R": 0.931885189040913,
+        "R2": 0.863721364479229,
+        "RMSE (ppm)": 2.375717909548892,
+        "MAE (ppm)": 1.585549340230908,
+        "Biais (ppm)": -0.299217098503153,
+        "Paramètres": 481,
+        "Meilleure époque": 2,
+        "Époques exécutées": 42
+      }
+    ]
+  },
+  "test": {
+    "performances": [
+      {
+        "Modèle": "Linéaire",
+        "R": 0.951685554659112,
+        "R2": 0.892725245052067,
+        "RMSE (ppm)": 2.081983820551747,
+        "MAE (ppm)": 1.556318186595652,
+        "Biais (ppm)": 0.723470891520131,
+        "|Biais| / écart-type CO": 0.113813158934331,
+        "Rappel CO élevé": 0.0,
+        "Points élevés retrouvés": 0,
+        "Points élevés mesurés": 258,
+        "Estimations négatives": 244,
+        "Estimations négatives (%)": 8.251606357795064,
+        "CO estimé min (ppm)": -6.713149824656488,
+        "CO estimé max (ppm)": 19.87215748788092,
+        "Rapport RMSE linéaire / modèle": 1.0,
+        "Réduction RMSE (%)": 0.0,
+        "Autocorrélation retard 1": 0.301881068045882
+      },
+      {
+        "Modèle": "MLP",
+        "R": 0.960147999758718,
+        "R2": 0.903512089839265,
+        "RMSE (ppm)": 1.974535901936116,
+        "MAE (ppm)": 1.389261143348289,
+        "Biais (ppm)": 0.763534039027119,
+        "|Biais| / écart-type CO": 0.120115711570611,
+        "Rappel CO élevé": 0.050387596899225,
+        "Points élevés retrouvés": 13,
+        "Points élevés mesurés": 258,
+        "Estimations négatives": 79,
+        "Estimations négatives (%)": 2.671626648630369,
+        "CO estimé min (ppm)": -1.719284841045399,
+        "CO estimé max (ppm)": 20.218447452793114,
+        "Rapport RMSE linéaire / modèle": 1.054416796630678,
+        "Réduction RMSE (%)": 5.160843112947722,
+        "Autocorrélation retard 1": 0.361220727217904
+      }
+    ],
+    "criteres": [
+      {
+        "Critère": "R",
+        "Résultat": 0.960147999758718,
+        "Opérateur": ">=",
+        "Seuil": 0.9,
+        "Verdict": "OK"
+      },
+      {
+        "Critère": "RMSE (ppm)",
+        "Résultat": 1.974535901936116,
+        "Opérateur": "<=",
+        "Seuil": 3.0,
+        "Verdict": "OK"
+      },
+      {
+        "Critère": "RMSE linéaire / RMSE MLP",
+        "Résultat": 1.054416796630678,
+        "Opérateur": ">=",
+        "Seuil": 1.05,
+        "Verdict": "OK"
+      },
+      {
+        "Critère": "|Biais| / écart-type CO",
+        "Résultat": 0.120115711570611,
+        "Opérateur": "<=",
+        "Seuil": 0.2,
+        "Verdict": "OK"
+      }
+    ],
+    "autocorrelation_residus": [
+      {
+        "Retard": 0,
+        "Linéaire": 1.0,
+        "MLP": 1.0
+      },
+      {
+        "Retard": 1,
+        "Linéaire": 0.301881068045882,
+        "MLP": 0.361220727217904
+      },
+      {
+        "Retard": 2,
+        "Linéaire": 0.251188209097265,
+        "MLP": 0.228362026106089
+      },
+      {
+        "Retard": 3,
+        "Linéaire": 0.522546112127242,
+        "MLP": 0.309937863249705
+      },
+      {
+        "Retard": 4,
+        "Linéaire": 0.219190326909818,
+        "MLP": 0.172182585259772
+      },
+      {
+        "Retard": 5,
+        "Linéaire": 0.190094744546825,
+        "MLP": 0.122856961262959
+      },
+      {
+        "Retard": 6,
+        "Linéaire": 0.457596676633836,
+        "MLP": 0.221655804079261
+      },
+      {
+        "Retard": 7,
+        "Linéaire": 0.150775840643868,
+        "MLP": 0.097752496726568
+      },
+      {
+        "Retard": 8,
+        "Linéaire": 0.127971765803398,
+        "MLP": 0.062922647056099
+      },
+      {
+        "Retard": 9,
+        "Linéaire": 0.387294501641924,
+        "MLP": 0.158333622522362
+      },
+      {
+        "Retard": 10,
+        "Linéaire": 0.089271102774694,
+        "MLP": 0.045760896015999
+      },
+      {
+        "Retard": 11,
+        "Linéaire": 0.071450352699579,
+        "MLP": 0.008659355673468
+      },
+      {
+        "Retard": 12,
+        "Linéaire": 0.332056489643991,
+        "MLP": 0.096110585189866
+      },
+      {
+        "Retard": 13,
+        "Linéaire": 0.046082938765014,
+        "MLP": -0.020397691580181
+      },
+      {
+        "Retard": 14,
+        "Linéaire": 0.014443918809426,
+        "MLP": -0.097391816841105
+      },
+      {
+        "Retard": 15,
+        "Linéaire": 0.07205609768761,
+        "MLP": -0.270534200661755
+      },
+      {
+        "Retard": 16,
+        "Linéaire": -0.01354511229484,
+        "MLP": -0.10395551789345
+      },
+      {
+        "Retard": 17,
+        "Linéaire": -0.001969851057837,
+        "MLP": -0.050129435839498
+      },
+      {
+        "Retard": 18,
+        "Linéaire": 0.250401426442548,
+        "MLP": 0.045067734568214
+      },
+      {
+        "Retard": 19,
+        "Linéaire": -0.013855646247962,
+        "MLP": -0.036762210377239
+      },
+      {
+        "Retard": 20,
+        "Linéaire": -0.012198839416886,
+        "MLP": -0.031249893202315
+      },
+      {
+        "Retard": 21,
+        "Linéaire": 0.248056930743352,
+        "MLP": 0.059990073504033
+      },
+      {
+        "Retard": 22,
+        "Linéaire": -0.00722994917085,
+        "MLP": -0.024907514572921
+      },
+      {
+        "Retard": 23,
+        "Linéaire": -0.009826443515917,
+        "MLP": -0.024115235054781
+      },
+      {
+        "Retard": 24,
+        "Linéaire": 0.262035840862263,
+        "MLP": 0.07267080110292
+      },
+      {
+        "Retard": 25,
+        "Linéaire": -0.005456499334859,
+        "MLP": -0.021777942407314
+      },
+      {
+        "Retard": 26,
+        "Linéaire": 0.006083577917201,
+        "MLP": -0.005889540261885
+      },
+      {
+        "Retard": 27,
+        "Linéaire": 0.267378844543734,
+        "MLP": 0.088486463710387
+      },
+      {
+        "Retard": 28,
+        "Linéaire": 0.000875277301874,
+        "MLP": -0.00046188236364
+      },
+      {
+        "Retard": 29,
+        "Linéaire": 0.009280482487262,
+        "MLP": 0.020260581051585
+      },
+      {
+        "Retard": 30,
+        "Linéaire": 0.382809148601875,
+        "MLP": 0.243631837422645
+      }
+    ],
+    "transitions_observees": 175,
+    "convention_residu": "mesuré moins estimé"
+  },
+  "supervision": {
+    "calibration": {
+      "mu": 0.03549320851155002,
+      "MAD": 1.0913630835026904,
+      "sigma": 1.6180549076010886,
+      "k": 1.0,
+      "z_max": 3.0,
+      "maximum_validation": 39.45178342307453,
+      "h": 98.62945855768632,
+      "h_min": 20.0,
+      "marge": 2.5,
+      "n_validation": 2956,
+      "paliers": {
+        "Train": {
+          "max": 44,
+          "au_moins_15": 79
+        },
+        "Validation": {
+          "max": 44,
+          "au_moins_15": 16
+        }
+      },
+      "gel_n_min": 45,
+      "gel_variation_min_ppm": 2.22,
+      "z_pic": 8.0,
+      "plage_CO_Train_ppm": [
+        0.0,
+        20.0
+      ],
+      "scenarios": {
+        "longueur_rejeu": 1000,
+        "debut_index_0": 400,
+        "duree": 400,
+        "biais_ppm": 8.090274538005444,
+        "derive_finale_ppm": 19.416658891213064
+      }
+    },
+    "alarmes_rejeu": 0,
+    "sources": {
+      "analyseur": 2953,
+      "logiciel": 4
+    },
+    "scenarios_simules": [
+      {
+        "Multiplicateur de h": 1.0,
+        "h": 98.62945855768632,
+        "Scénario": "maintenance",
+        "Détectée": true,
+        "Délai (échantillons)": 0,
+        "Cause de détection": "analyseur indisponible",
+        "RMSE publiée (ppm)": 2.333342715772632,
+        "RMSE analyseur perturbé (ppm)": null,
+        "Disponibilité (%)": 96.75,
+        "Délai (minutes approx.)": 0.0,
+        "Alarmes rejeu non perturbé": 0
+      },
+      {
+        "Multiplicateur de h": 1.0,
+        "h": 98.62945855768632,
+        "Scénario": "biais",
+        "Détectée": true,
+        "Délai (échantillons)": 100,
+        "Cause de détection": "CUSUM",
+        "RMSE publiée (ppm)": 4.529251710677078,
+        "RMSE analyseur perturbé (ppm)": 8.090274538005444,
+        "Disponibilité (%)": 99.5,
+        "Délai (minutes approx.)": 100.0,
+        "Alarmes rejeu non perturbé": 0
+      },
+      {
+        "Multiplicateur de h": 1.0,
+        "h": 98.62945855768632,
+        "Scénario": "dérive",
+        "Détectée": true,
+        "Délai (échantillons)": 112,
+        "Cause de détection": "CUSUM",
+        "RMSE publiée (ppm)": 2.64307144633311,
+        "RMSE analyseur perturbé (ppm)": 11.217234981630568,
+        "Disponibilité (%)": 99.5,
+        "Délai (minutes approx.)": 112.0,
+        "Alarmes rejeu non perturbé": 0
+      },
+      {
+        "Multiplicateur de h": 1.0,
+        "h": 98.62945855768632,
+        "Scénario": "gel",
+        "Détectée": true,
+        "Délai (échantillons)": 19,
+        "Cause de détection": "gel",
+        "RMSE publiée (ppm)": 2.611936347385752,
+        "RMSE analyseur perturbé (ppm)": 10.87996731278342,
+        "Disponibilité (%)": 96.75,
+        "Délai (minutes approx.)": 19.0,
+        "Alarmes rejeu non perturbé": 0
+      }
+    ],
+    "compromis": [
+      {
+        "Multiplicateur de h": 0.5,
+        "h": 49.31472927884316,
+        "Scénario": "maintenance",
+        "Détectée": true,
+        "Délai (échantillons)": 0,
+        "Cause de détection": "analyseur indisponible",
+        "RMSE publiée (ppm)": 2.333342715772632,
+        "RMSE analyseur perturbé (ppm)": null,
+        "Disponibilité (%)": 96.75,
+        "Délai (minutes approx.)": 0.0,
+        "Alarmes rejeu non perturbé": 0
+      },
+      {
+        "Multiplicateur de h": 0.5,
+        "h": 49.31472927884316,
+        "Scénario": "biais",
+        "Détectée": true,
+        "Délai (échantillons)": 24,
+        "Cause de détection": "CUSUM",
+        "RMSE publiée (ppm)": 3.026199581673076,
+        "RMSE analyseur perturbé (ppm)": 8.090274538005444,
+        "Disponibilité (%)": 96.75,
+        "Délai (minutes approx.)": 24.0,
+        "Alarmes rejeu non perturbé": 0
+      },
+      {
+        "Multiplicateur de h": 0.5,
+        "h": 49.31472927884316,
+        "Scénario": "dérive",
+        "Détectée": true,
+        "Délai (échantillons)": 88,
+        "Cause de détection": "CUSUM",
+        "RMSE publiée (ppm)": 2.411437349389623,
+        "RMSE analyseur perturbé (ppm)": 11.217234981630568,
+        "Disponibilité (%)": 99.5,
+        "Délai (minutes approx.)": 88.0,
+        "Alarmes rejeu non perturbé": 0
+      },
+      {
+        "Multiplicateur de h": 0.5,
+        "h": 49.31472927884316,
+        "Scénario": "gel",
+        "Détectée": true,
+        "Délai (échantillons)": 19,
+        "Cause de détection": "gel",
+        "RMSE publiée (ppm)": 2.611936347385752,
+        "RMSE analyseur perturbé (ppm)": 10.87996731278342,
+        "Disponibilité (%)": 96.75,
+        "Délai (minutes approx.)": 19.0,
+        "Alarmes rejeu non perturbé": 0
+      },
+      {
+        "Multiplicateur de h": 1.0,
+        "h": 98.62945855768632,
+        "Scénario": "maintenance",
+        "Détectée": true,
+        "Délai (échantillons)": 0,
+        "Cause de détection": "analyseur indisponible",
+        "RMSE publiée (ppm)": 2.333342715772632,
+        "RMSE analyseur perturbé (ppm)": null,
+        "Disponibilité (%)": 96.75,
+        "Délai (minutes approx.)": 0.0,
+        "Alarmes rejeu non perturbé": 0
+      },
+      {
+        "Multiplicateur de h": 1.0,
+        "h": 98.62945855768632,
+        "Scénario": "biais",
+        "Détectée": true,
+        "Délai (échantillons)": 100,
+        "Cause de détection": "CUSUM",
+        "RMSE publiée (ppm)": 4.529251710677078,
+        "RMSE analyseur perturbé (ppm)": 8.090274538005444,
+        "Disponibilité (%)": 99.5,
+        "Délai (minutes approx.)": 100.0,
+        "Alarmes rejeu non perturbé": 0
+      },
+      {
+        "Multiplicateur de h": 1.0,
+        "h": 98.62945855768632,
+        "Scénario": "dérive",
+        "Détectée": true,
+        "Délai (échantillons)": 112,
+        "Cause de détection": "CUSUM",
+        "RMSE publiée (ppm)": 2.64307144633311,
+        "RMSE analyseur perturbé (ppm)": 11.217234981630568,
+        "Disponibilité (%)": 99.5,
+        "Délai (minutes approx.)": 112.0,
+        "Alarmes rejeu non perturbé": 0
+      },
+      {
+        "Multiplicateur de h": 1.0,
+        "h": 98.62945855768632,
+        "Scénario": "gel",
+        "Détectée": true,
+        "Délai (échantillons)": 19,
+        "Cause de détection": "gel",
+        "RMSE publiée (ppm)": 2.611936347385752,
+        "RMSE analyseur perturbé (ppm)": 10.87996731278342,
+        "Disponibilité (%)": 96.75,
+        "Délai (minutes approx.)": 19.0,
+        "Alarmes rejeu non perturbé": 0
+      },
+      {
+        "Multiplicateur de h": 2.0,
+        "h": 197.25891711537264,
+        "Scénario": "maintenance",
+        "Détectée": true,
+        "Délai (échantillons)": 0,
+        "Cause de détection": "analyseur indisponible",
+        "RMSE publiée (ppm)": 2.333342715772632,
+        "RMSE analyseur perturbé (ppm)": null,
+        "Disponibilité (%)": 96.75,
+        "Délai (minutes approx.)": 0.0,
+        "Alarmes rejeu non perturbé": 0
+      },
+      {
+        "Multiplicateur de h": 2.0,
+        "h": 197.25891711537264,
+        "Scénario": "biais",
+        "Détectée": true,
+        "Délai (échantillons)": 151,
+        "Cause de détection": "CUSUM",
+        "RMSE publiée (ppm)": 5.294717559018991,
+        "RMSE analyseur perturbé (ppm)": 8.090274538005444,
+        "Disponibilité (%)": 99.5,
+        "Délai (minutes approx.)": 151.0,
+        "Alarmes rejeu non perturbé": 0
+      },
+      {
+        "Multiplicateur de h": 2.0,
+        "h": 197.25891711537264,
+        "Scénario": "dérive",
+        "Détectée": true,
+        "Délai (échantillons)": 163,
+        "Cause de détection": "CUSUM",
+        "RMSE publiée (ppm)": 3.458895302523371,
+        "RMSE analyseur perturbé (ppm)": 11.217234981630568,
+        "Disponibilité (%)": 99.5,
+        "Délai (minutes approx.)": 163.0,
+        "Alarmes rejeu non perturbé": 0
+      },
+      {
+        "Multiplicateur de h": 2.0,
+        "h": 197.25891711537264,
+        "Scénario": "gel",
+        "Détectée": true,
+        "Délai (échantillons)": 19,
+        "Cause de détection": "gel",
+        "RMSE publiée (ppm)": 2.611936347385752,
+        "RMSE analyseur perturbé (ppm)": 10.87996731278342,
+        "Disponibilité (%)": 96.75,
+        "Délai (minutes approx.)": 19.0,
+        "Alarmes rejeu non perturbé": 0
+      }
+    ]
+  },
+  "robustesse_validation": {
+    "essais": [
+      {
+        "Graine": 1,
+        "R": 0.94500005744306,
+        "R2": 0.877614542784313,
+        "RMSE (ppm)": 2.251364898869061,
+        "MAE (ppm)": 1.60571397395249,
+        "Biais (ppm)": 0.781265016237472,
+        "Meilleure époque": 400,
+        "Époques exécutées": 400
+      },
+      {
+        "Graine": 2,
+        "R": 0.933018539898185,
+        "R2": 0.864785177183172,
+        "RMSE (ppm)": 2.366427126764556,
+        "MAE (ppm)": 1.606180137314631,
+        "Biais (ppm)": -0.439780364124203,
+        "Meilleure époque": 6,
+        "Époques exécutées": 46
+      },
+      {
+        "Graine": 3,
+        "R": 0.943066095062266,
+        "R2": 0.875146017768355,
+        "RMSE (ppm)": 2.273956658311412,
+        "MAE (ppm)": 1.55762983791798,
+        "Biais (ppm)": 0.489830843396515,
+        "Meilleure époque": 400,
+        "Époques exécutées": 400
+      },
+      {
+        "Graine": 4,
+        "R": 0.941571020576936,
+        "R2": 0.88026160792885,
+        "RMSE (ppm)": 2.226884509620097,
+        "MAE (ppm)": 1.486788021267313,
+        "Biais (ppm)": 0.363144489521484,
+        "Meilleure époque": 83,
+        "Époques exécutées": 123
+      },
+      {
+        "Graine": 5,
+        "R": 0.94259366022515,
+        "R2": 0.870979471019235,
+        "RMSE (ppm)": 2.311587793364681,
+        "MAE (ppm)": 1.602806035102839,
+        "Biais (ppm)": 0.220758845966967,
+        "Meilleure époque": 4,
+        "Époques exécutées": 44
+      }
+    ],
+    "statistiques": {
+      "RMSE moyenne (ppm)": 2.286044197385961,
+      "RMSE minimale (ppm)": 2.2268845096200973,
+      "RMSE maximale (ppm)": 2.3664271267645556,
+      "Écart-type population (ppm)": 0.048913232635076825
+    }
+  },
+  "verdict_pedagogique": "OK",
+  "limites": [
+    "Sur Test, le rappel au niveau CO ≥ 20 ppm est de 5.04% (13/258) pour le MLP.",
+    "Les estimations négatives sont conservées dans les métriques.",
+    "Les résidus sont autocorrélés.",
+    "La supervision a été évaluée en rejeu."
+  ]
+}

@@ -1,0 +1,4 @@
+{% extends "base.html" %}{% block content %}
+<section class="panel"><h2>Métriques archivées</h2><label>Grandeur <select id="target"></select></label><p>Les comparaisons portent sur une seule grandeur à la fois. Les partitions et la provenance sont conservées.</p><div id="metrics"></div><label id="metric-label">Indicateur <select id="metric"></select></label><div id="metric-chart" class="chart"></div></section>
+<section class="panel"><h2>Mesures et estimations archivées</h2><p id="source"></p><div id="timeline" class="chart"></div><div id="residual" class="chart"></div></section>
+{% endblock %}

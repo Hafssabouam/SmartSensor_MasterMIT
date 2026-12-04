@@ -1,0 +1,5 @@
+{% extends "base.html" %}{% block content %}
+<div id="general" class="cards"></div><div class="split">
+<section class="panel"><h2>Variables d’entrée et de sortie</h2><p>{{ project.inputs|join(' · ') }}</p><ul>{% for target, unit in project.targets.items() %}<li>{{ target }} · {{ unit }}</li>{% endfor %}</ul></section>
+<section class="panel"><h2>Répartition des observations</h2><div id="partitions"></div></section></div>
+{% endblock %}

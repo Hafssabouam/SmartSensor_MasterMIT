@@ -1,0 +1,5 @@
+﻿Limite issue de la validation finale du MLP 14-5-1
+Le rappel au niveau CO >= 20 ppm sur Test est de 13/258 (5,04 %), avec une tolérance de +/-3 échantillons.
+Le secours logiciel sert à la continuité de publication dans ce banc d'essai pédagogique.
+La détection des niveaux élevés reste une limite du modèle, y compris pendant une bascule.
+Référence : ../etape6/metriques.csv.

@@ -1,0 +1,5 @@
+{% extends "base.html" %}{% block content %}
+{% if key == 'master_mit' %}<section class="panel"><h2>Prédictions archivées</h2><p>Les fichiers fournis contiennent des prédictions historiques et des métriques. Aucun modèle sérialisé ne permet de calculer une nouvelle estimation.</p><a class="button" href="/projects/{{ key }}/comparison">Consulter les prédictions</a></section>
+{% else %}<section class="panel"><h2>Estimer une concentration</h2><div class="controls"><label>Modèle <select id="model"></select></label><label>Indice de ligne (base zéro) <input id="sample-index" type="number" min="0" step="1"></label><button id="sample">Charger un échantillon</button></div>
+<p id="sample-info"></p><div id="architecture"></div><form id="prediction"><div class="fields" id="fields"></div><button type="submit">Calculer l’estimation</button></form><p id="estimate" class="estimate" aria-live="polite"></p><button id="export" disabled>Exporter les prédictions CSV</button></section>{% endif %}
+{% endblock %}

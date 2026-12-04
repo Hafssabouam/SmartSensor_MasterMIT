@@ -1,0 +1,13 @@
+{
+  "rows": 13368,
+  "columns": 8,
+  "missing": 0,
+  "duplicate_rows_retained": 6897,
+  "sha256": "af9f1393c033f7fc1bda0b045699e4c6055c5473757a7dd810844177581231a4",
+  "partitions": {
+    "Train": 9351,
+    "Validation": 1999,
+    "Test": 2006
+  },
+  "purged": 12
+}

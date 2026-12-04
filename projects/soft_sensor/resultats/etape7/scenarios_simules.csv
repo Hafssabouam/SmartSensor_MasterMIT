@@ -1,0 +1,5 @@
+﻿Multiplicateur de h;h;Scénario;Détectée;Délai (échantillons);Cause de détection;RMSE publiée (ppm);RMSE analyseur perturbé (ppm);Disponibilité (%);Délai (minutes approx.);Alarmes rejeu non perturbé
+1.0;98.62945855768632;maintenance;True;0;analyseur indisponible;2.3333427157726323;;96.75;0.0;0
+1.0;98.62945855768632;biais;True;100;CUSUM;4.5292517106770775;8.090274538005444;99.5;100.0;0
+1.0;98.62945855768632;dérive;True;112;CUSUM;2.64307144633311;11.217234981630568;99.5;112.0;0
+1.0;98.62945855768632;gel;True;19;gel;2.611936347385752;10.87996731278342;96.75;19.0;0

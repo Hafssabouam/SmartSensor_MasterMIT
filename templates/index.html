@@ -1,0 +1,9 @@
+{% extends "base.html" %}{% block content %}
+<section class="hero"><div><p class="eyebrow">MASTER · ENSAM CASABLANCA</p><h1>SmartSensor</h1><p class="subtitle">Intelligent Soft Sensing Platform</p><p>Quatre projets pour explorer les mesures, estimer des concentrations et rejouer la supervision de procédés.</p><a class="button" href="#projets">Explorer les projets</a></div>
+<div class="signal" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></section>
+<div id="general" class="cards" aria-live="polite"></div>
+<section class="panel"><h2>Comment fonctionne un capteur logiciel ?</h2><p>Un capteur logiciel apprend la relation entre des mesures accessibles et une grandeur difficile ou coûteuse à mesurer. Il utilise ensuite cette relation pour produire une estimation.</p>
+<ol class="flow"><li>Capteurs physiques</li><li>Acquisition</li><li>Prétraitement</li><li>Modèle intelligent</li><li>Estimation</li></ol></section>
+<h2 id="projets">Explorer les quatre projets</h2>
+<div class="cards projects">{% for id, item in projects.items() %}<article class="panel"><span class="symbol">{{ item.icon }}</span><h3>{{ item.title }}</h3><p>{{ item.description }}</p><a class="button" href="/projects/{{ id }}">Ouvrir le dashboard</a></article>{% endfor %}</div>
+{% endblock %}

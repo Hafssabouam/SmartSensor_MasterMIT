@@ -1,0 +1,5 @@
+Scenario,Detectee,Delai_echantillons,Fausse_alarme,RMSE_publie,RMSE_analyseur_seul
+maintenance,True,0.0,False,0.17742528813062378,
+biais,True,9.0,False,0.4226874195375862,0.3432050030548194
+derive,True,9.0,False,0.30890653019711284,0.6620486878991642
+gel,False,,False,0.25131234497501725,0.25131234497501725

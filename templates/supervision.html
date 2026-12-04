@@ -1,0 +1,5 @@
+{% extends "base.html" %}{% block content %}
+<section class="panel"><h2>Rejeu historique</h2><p>Lecture de traces archivées. Les scénarios de perturbation modifient une copie de la mesure de référence.</p>
+<div class="controls"><label>Grandeur <select id="target"></select></label><label>Scénario <select id="scenario"></select></label><label>Vitesse <select id="speed"><option value="1">1×</option><option value="4">4×</option><option value="16">16×</option><option value="64">64×</option></select></label></div>
+<div class="controls"><button id="play">Démarrer</button><button id="pause">Pause</button><button id="reset">Réinitialiser</button><span id="status" role="status"></span></div><p id="source"></p><div id="timeline" class="chart"></div><div id="residual" class="chart"></div><div id="cusum" class="chart"></div></section>
+{% endblock %}

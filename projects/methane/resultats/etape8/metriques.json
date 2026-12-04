@@ -1,0 +1,105 @@
+{
+  "audit": {
+    "rows": 13368,
+    "columns": 8,
+    "missing": 0,
+    "duplicate_rows_retained": 6897,
+    "sha256": "af9f1393c033f7fc1bda0b045699e4c6055c5473757a7dd810844177581231a4",
+    "partitions": {
+      "Train": 9351,
+      "Validation": 1999,
+      "Test": 2006
+    },
+    "purged": 12
+  },
+  "architecture": [
+    7,
+    5,
+    1
+  ],
+  "epoch": 19,
+  "metrics": {
+    "Lineaire": {
+      "R": 0.9256234750812092,
+      "R2": 0.8529558674992523,
+      "RMSE": 0.07119469289626629,
+      "MAE": 0.049532954389916006,
+      "biais": -0.006346946618499812,
+      "negatifs": 0,
+      "rappel_haut": 0.49206349206349204
+    },
+    "MLP": {
+      "R": 0.9204373327751132,
+      "R2": 0.8064556271519107,
+      "RMSE": 0.08167968341013615,
+      "MAE": 0.05932544941973575,
+      "biais": -0.025239236181956032,
+      "negatifs": 0,
+      "rappel_haut": 0.7063492063492064
+    },
+    "Persistance": {
+      "R": 0.9196056530975427,
+      "R2": 0.8198063131765349,
+      "RMSE": 0.07881221924481711,
+      "MAE": 0.03718843469591226,
+      "biais": 0.029411764705882353,
+      "negatifs": 0,
+      "rappel_haut": 0.49206349206349204
+    }
+  },
+  "verdict": {
+    "R": true,
+    "RMSE": true,
+    "gain": false,
+    "biais": true
+  },
+  "supervision": {
+    "normal": {
+      "alarme_dans_fenetre": false,
+      "delai_lignes": null,
+      "alarmes_avant": 0
+    },
+    "maintenance": {
+      "alarme_dans_fenetre": true,
+      "delai_lignes": 0,
+      "alarmes_avant": 0
+    },
+    "biais": {
+      "alarme_dans_fenetre": false,
+      "delai_lignes": null,
+      "alarmes_avant": 0
+    },
+    "derive": {
+      "alarme_dans_fenetre": false,
+      "delai_lignes": null,
+      "alarmes_avant": 0
+    },
+    "gel": {
+      "alarme_dans_fenetre": true,
+      "delai_lignes": 182,
+      "alarmes_avant": 0
+    }
+  },
+  "robustesse": [
+    {
+      "seed": 1,
+      "RMSE_validation": 0.09246309555749735
+    },
+    {
+      "seed": 2,
+      "RMSE_validation": 0.057390828337819444
+    },
+    {
+      "seed": 3,
+      "RMSE_validation": 0.04844005269933674
+    },
+    {
+      "seed": 4,
+      "RMSE_validation": 0.06954448393452672
+    },
+    {
+      "seed": 5,
+      "RMSE_validation": 0.047217583508514
+    }
+  ]
+}

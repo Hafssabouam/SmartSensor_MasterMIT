@@ -1,0 +1,1 @@
+Aucune correction: alertes statistiques non confirmees, valeurs finies. Repetitions et DMM116 negatif conserves.

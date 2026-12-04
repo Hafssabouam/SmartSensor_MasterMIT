@@ -1,0 +1,36 @@
+{
+  "mu": 0.03549320851155002,
+  "MAD": 1.0913630835026904,
+  "sigma": 1.6180549076010886,
+  "k": 1.0,
+  "z_max": 3.0,
+  "maximum_validation": 39.45178342307453,
+  "h": 98.62945855768632,
+  "h_min": 20.0,
+  "marge": 2.5,
+  "n_validation": 2956,
+  "paliers": {
+    "Train": {
+      "max": 44,
+      "au_moins_15": 79
+    },
+    "Validation": {
+      "max": 44,
+      "au_moins_15": 16
+    }
+  },
+  "gel_n_min": 45,
+  "gel_variation_min_ppm": 2.22,
+  "z_pic": 8.0,
+  "plage_CO_Train_ppm": [
+    0.0,
+    20.0
+  ],
+  "scenarios": {
+    "longueur_rejeu": 1000,
+    "debut_index_0": 400,
+    "duree": 400,
+    "biais_ppm": 8.090274538005444,
+    "derive_finale_ppm": 19.416658891213064
+  }
+}

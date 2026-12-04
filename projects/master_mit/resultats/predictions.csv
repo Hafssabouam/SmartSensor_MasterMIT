@@ -1,0 +1,137 @@
+Experiment,Batch,Gas,Bloc,Modele,Cible,Valeur_reelle,Prediction,Erreur
+139,day-2-afternoon,air,validation,Linear Regression,ace_conc,0.0,-0.0046388817552621975,0.0046388817552621975
+140,day-2-afternoon,air,validation,Linear Regression,ace_conc,0.0,-0.026151360736446222,0.026151360736446222
+141,day-2-afternoon,ethanol,validation,Linear Regression,ace_conc,0.0,-0.07511957153387053,0.07511957153387053
+142,day-2-afternoon,mixture,validation,Linear Regression,ace_conc,0.1,0.05158359025758394,0.04841640974241607
+144,day-2-afternoon,mixture,validation,Linear Regression,ace_conc,0.1,0.19504230626696947,-0.09504230626696947
+145,day-2-afternoon,acetone,validation,Linear Regression,ace_conc,0.3,0.39249719554466445,-0.09249719554466446
+146,day-2-afternoon,mixture,validation,Linear Regression,ace_conc,0.3,0.48157663813728824,-0.18157663813728825
+147,day-2-afternoon,mixture,validation,Linear Regression,ace_conc,0.1,0.656897299049699,-0.556897299049699
+148,day-2-afternoon,acetone,validation,Linear Regression,ace_conc,0.1,0.13449930550516115,-0.03449930550516114
+149,day-2-afternoon,ethanol,validation,Linear Regression,ace_conc,0.0,0.7253002008771665,-0.7253002008771665
+139,day-2-afternoon,air,validation,Random Forest,ace_conc,0.0,0.0,0.0
+140,day-2-afternoon,air,validation,Random Forest,ace_conc,0.0,0.0,0.0
+141,day-2-afternoon,ethanol,validation,Random Forest,ace_conc,0.0,0.002,-0.002
+142,day-2-afternoon,mixture,validation,Random Forest,ace_conc,0.1,0.2080000000000002,-0.10800000000000021
+144,day-2-afternoon,mixture,validation,Random Forest,ace_conc,0.1,0.09999999999999981,1.942890293094024e-16
+145,day-2-afternoon,acetone,validation,Random Forest,ace_conc,0.3,0.2940000000000004,0.005999999999999561
+146,day-2-afternoon,mixture,validation,Random Forest,ace_conc,0.3,0.3000000000000005,-4.996003610813204e-16
+147,day-2-afternoon,mixture,validation,Random Forest,ace_conc,0.1,0.4119999999999998,-0.31199999999999983
+148,day-2-afternoon,acetone,validation,Random Forest,ace_conc,0.1,0.057999999999999954,0.04200000000000005
+149,day-2-afternoon,ethanol,validation,Random Forest,ace_conc,0.0,0.06899999999999995,-0.06899999999999995
+139,day-2-afternoon,air,validation,"MLP (32, 16)",ace_conc,0.0,-0.0166370984728611,0.0166370984728611
+140,day-2-afternoon,air,validation,"MLP (32, 16)",ace_conc,0.0,-0.01811179862036938,0.01811179862036938
+141,day-2-afternoon,ethanol,validation,"MLP (32, 16)",ace_conc,0.0,-0.017665635924971612,0.017665635924971612
+142,day-2-afternoon,mixture,validation,"MLP (32, 16)",ace_conc,0.1,0.19428920933836152,-0.09428920933836152
+144,day-2-afternoon,mixture,validation,"MLP (32, 16)",ace_conc,0.1,0.15304447768579715,-0.05304447768579715
+145,day-2-afternoon,acetone,validation,"MLP (32, 16)",ace_conc,0.3,0.17399254065297687,0.12600745934702312
+146,day-2-afternoon,mixture,validation,"MLP (32, 16)",ace_conc,0.3,0.39580238981375093,-0.09580238981375094
+147,day-2-afternoon,mixture,validation,"MLP (32, 16)",ace_conc,0.1,0.13746287584458983,-0.03746287584458982
+148,day-2-afternoon,acetone,validation,"MLP (32, 16)",ace_conc,0.1,0.0004926602016905868,0.09950733979830942
+149,day-2-afternoon,ethanol,validation,"MLP (32, 16)",ace_conc,0.0,-0.17585981501641557,0.17585981501641557
+153,day-3-morning,air,controle,"MLP (32, 16)",ace_conc,0.0,-0.01728219717581081,0.01728219717581081
+154,day-3-morning,acetone,controle,"MLP (32, 16)",ace_conc,0.1,-0.04310953686540231,0.14310953686540231
+155,day-3-morning,ethanol,controle,"MLP (32, 16)",ace_conc,0.0,-0.1139245398117662,0.1139245398117662
+156,day-3-morning,mixture,controle,"MLP (32, 16)",ace_conc,0.3,0.06051392120393162,0.23948607879606837
+157,day-3-morning,mixture,controle,"MLP (32, 16)",ace_conc,0.1,-0.12769196476648603,0.22769196476648604
+158,day-3-morning,ethanol,controle,"MLP (32, 16)",ace_conc,0.0,-0.08384854507440831,0.08384854507440831
+159,day-3-morning,mixture,controle,"MLP (32, 16)",ace_conc,0.1,0.02342591917974879,0.07657408082025122
+160,day-3-morning,acetone,controle,"MLP (32, 16)",ace_conc,0.3,0.11407468766596651,0.18592531233403348
+162,day-3-morning,mixture,controle,"MLP (32, 16)",ace_conc,1.0,0.7016867576082758,0.2983132423917242
+163,day-3-morning,ethanol,controle,"MLP (32, 16)",ace_conc,0.0,-0.5112853806261533,0.5112853806261533
+164,day-3-morning,acetone,controle,"MLP (32, 16)",ace_conc,1.0,0.787209544720409,0.21279045527959095
+167,day-4-afternoon,acetone,controle,"MLP (32, 16)",ace_conc,0.3,0.024557512862092956,0.27544248713790703
+168,day-4-afternoon,ethanol,controle,"MLP (32, 16)",ace_conc,0.0,-0.13949182941474314,0.13949182941474314
+169,day-4-afternoon,mixture,controle,"MLP (32, 16)",ace_conc,0.1,-0.16932667830977544,0.2693266783097754
+171,day-4-afternoon,acetone,controle,"MLP (32, 16)",ace_conc,0.1,-0.16880882709522194,0.2688088270952219
+172,day-4-afternoon,mixture,controle,"MLP (32, 16)",ace_conc,1.0,0.387877968611984,0.612122031388016
+178,day-4-afternoon,mixture,controle,"MLP (32, 16)",ace_conc,1.0,0.2773496879880259,0.722650312011974
+179,day-4-afternoon,mixture,controle,"MLP (32, 16)",ace_conc,0.1,-0.39560412887824936,0.49560412887824934
+181,day-4-afternoon,mixture,controle,"MLP (32, 16)",ace_conc,0.1,-0.5686402568357227,0.6686402568357227
+153,day-3-morning,air,controle,Linear Regression,ace_conc,0.0,-0.012010679258244089,0.012010679258244089
+154,day-3-morning,acetone,controle,Linear Regression,ace_conc,0.1,0.0936344514871151,0.0063655485128849
+155,day-3-morning,ethanol,controle,Linear Regression,ace_conc,0.0,-0.12655257643778287,0.12655257643778287
+156,day-3-morning,mixture,controle,Linear Regression,ace_conc,0.3,0.11874998404722467,0.18125001595277532
+157,day-3-morning,mixture,controle,Linear Regression,ace_conc,0.1,-0.10199850669223101,0.20199850669223102
+158,day-3-morning,ethanol,controle,Linear Regression,ace_conc,0.0,-0.14810397270625422,0.14810397270625422
+159,day-3-morning,mixture,controle,Linear Regression,ace_conc,0.1,-0.013797038528106792,0.1137970385281068
+160,day-3-morning,acetone,controle,Linear Regression,ace_conc,0.3,0.12639234345704406,0.17360765654295593
+162,day-3-morning,mixture,controle,Linear Regression,ace_conc,1.0,0.29571590445091667,0.7042840955490833
+163,day-3-morning,ethanol,controle,Linear Regression,ace_conc,0.0,-0.5754954938226803,0.5754954938226803
+164,day-3-morning,acetone,controle,Linear Regression,ace_conc,1.0,0.3194885830976094,0.6805114169023906
+167,day-4-afternoon,acetone,controle,Linear Regression,ace_conc,0.3,0.41502047026159783,-0.11502047026159784
+168,day-4-afternoon,ethanol,controle,Linear Regression,ace_conc,0.0,-0.06792775762806894,0.06792775762806894
+169,day-4-afternoon,mixture,controle,Linear Regression,ace_conc,0.1,0.06770423462836947,0.032295765371630536
+171,day-4-afternoon,acetone,controle,Linear Regression,ace_conc,0.1,0.19102563282656923,-0.09102563282656922
+172,day-4-afternoon,mixture,controle,Linear Regression,ace_conc,1.0,0.703340408305157,0.296659591694843
+178,day-4-afternoon,mixture,controle,Linear Regression,ace_conc,1.0,0.4902014588598699,0.5097985411401301
+179,day-4-afternoon,mixture,controle,Linear Regression,ace_conc,0.1,-0.2351484165496188,0.3351484165496188
+181,day-4-afternoon,mixture,controle,Linear Regression,ace_conc,0.1,0.14175261719764332,-0.04175261719764331
+139,day-2-afternoon,air,validation,Linear Regression,eth_conc,0.0,0.006350881653164109,-0.006350881653164109
+140,day-2-afternoon,air,validation,Linear Regression,eth_conc,0.0,-0.0005704924508047604,0.0005704924508047604
+141,day-2-afternoon,ethanol,validation,Linear Regression,eth_conc,0.1,0.12554250948450107,-0.02554250948450107
+142,day-2-afternoon,mixture,validation,Linear Regression,eth_conc,0.3,0.6977978994753964,-0.3977978994753964
+144,day-2-afternoon,mixture,validation,Linear Regression,eth_conc,0.1,0.16076687874549922,-0.060766878745499214
+145,day-2-afternoon,acetone,validation,Linear Regression,eth_conc,0.0,0.09879265488308292,-0.09879265488308292
+146,day-2-afternoon,mixture,validation,Linear Regression,eth_conc,0.1,0.22524858764892386,-0.12524858764892385
+147,day-2-afternoon,mixture,validation,Linear Regression,eth_conc,1.0,1.845804811601683,-0.845804811601683
+148,day-2-afternoon,acetone,validation,Linear Regression,eth_conc,0.0,0.025323340254815196,-0.025323340254815196
+149,day-2-afternoon,ethanol,validation,Linear Regression,eth_conc,1.0,1.6439402588020517,-0.6439402588020517
+139,day-2-afternoon,air,validation,Random Forest,eth_conc,0.0,0.0002,-0.0002
+140,day-2-afternoon,air,validation,Random Forest,eth_conc,0.0,0.0002,-0.0002
+141,day-2-afternoon,ethanol,validation,Random Forest,eth_conc,0.1,0.07311666666666658,0.026883333333333426
+142,day-2-afternoon,mixture,validation,Random Forest,eth_conc,0.3,0.17300000000000007,0.12699999999999992
+144,day-2-afternoon,mixture,validation,Random Forest,eth_conc,0.1,0.16500000000000006,-0.06500000000000006
+145,day-2-afternoon,acetone,validation,Random Forest,eth_conc,0.0,0.14799999999999996,-0.14799999999999996
+146,day-2-afternoon,mixture,validation,Random Forest,eth_conc,0.1,0.13199999999999987,-0.03199999999999986
+147,day-2-afternoon,mixture,validation,Random Forest,eth_conc,1.0,0.971,0.029000000000000026
+148,day-2-afternoon,acetone,validation,Random Forest,eth_conc,0.0,0.044283333333333334,-0.044283333333333334
+149,day-2-afternoon,ethanol,validation,Random Forest,eth_conc,1.0,0.3790000000000001,0.6209999999999999
+139,day-2-afternoon,air,validation,"MLP (32, 16)",eth_conc,0.0,-0.0061891053781081284,0.0061891053781081284
+140,day-2-afternoon,air,validation,"MLP (32, 16)",eth_conc,0.0,-0.008355022520469824,0.008355022520469824
+141,day-2-afternoon,ethanol,validation,"MLP (32, 16)",eth_conc,0.1,0.09021528965398895,0.009784710346011055
+142,day-2-afternoon,mixture,validation,"MLP (32, 16)",eth_conc,0.3,0.3618862558752608,-0.06188625587526081
+144,day-2-afternoon,mixture,validation,"MLP (32, 16)",eth_conc,0.1,0.16183161627215992,-0.06183161627215991
+145,day-2-afternoon,acetone,validation,"MLP (32, 16)",eth_conc,0.0,-0.05981103333046245,0.05981103333046245
+146,day-2-afternoon,mixture,validation,"MLP (32, 16)",eth_conc,0.1,0.09239683406964616,0.007603165930353845
+147,day-2-afternoon,mixture,validation,"MLP (32, 16)",eth_conc,1.0,1.0373762993546698,-0.037376299354669795
+148,day-2-afternoon,acetone,validation,"MLP (32, 16)",eth_conc,0.0,-0.03871771929284984,0.03871771929284984
+149,day-2-afternoon,ethanol,validation,"MLP (32, 16)",eth_conc,1.0,0.4189512700178246,0.5810487299821754
+153,day-3-morning,air,controle,"MLP (32, 16)",eth_conc,0.0,-0.00757516315867468,0.00757516315867468
+154,day-3-morning,acetone,controle,"MLP (32, 16)",eth_conc,0.0,-0.03418184113211675,0.03418184113211675
+155,day-3-morning,ethanol,controle,"MLP (32, 16)",eth_conc,0.3,0.18787766597489336,0.11212233402510663
+156,day-3-morning,mixture,controle,"MLP (32, 16)",eth_conc,0.1,0.05415251786131281,0.045847482138687196
+157,day-3-morning,mixture,controle,"MLP (32, 16)",eth_conc,0.3,0.17127456755276171,0.12872543244723827
+158,day-3-morning,ethanol,controle,"MLP (32, 16)",eth_conc,0.1,0.14973544078411194,-0.049735440784111934
+159,day-3-morning,mixture,controle,"MLP (32, 16)",eth_conc,0.1,0.15907212760652134,-0.059072127606521335
+160,day-3-morning,acetone,controle,"MLP (32, 16)",eth_conc,0.0,0.05814681686965628,-0.05814681686965628
+162,day-3-morning,mixture,controle,"MLP (32, 16)",eth_conc,0.1,0.2613468153702472,-0.16134681537024717
+163,day-3-morning,ethanol,controle,"MLP (32, 16)",eth_conc,1.0,0.6386146989496866,0.3613853010503134
+164,day-3-morning,acetone,controle,"MLP (32, 16)",eth_conc,0.0,0.21355700845822667,-0.21355700845822667
+167,day-4-afternoon,acetone,controle,"MLP (32, 16)",eth_conc,0.0,0.17414156949406612,-0.17414156949406612
+168,day-4-afternoon,ethanol,controle,"MLP (32, 16)",eth_conc,0.1,0.10446895051091465,-0.004468950510914643
+169,day-4-afternoon,mixture,controle,"MLP (32, 16)",eth_conc,0.3,0.29918970596918826,0.0008102940308117312
+171,day-4-afternoon,acetone,controle,"MLP (32, 16)",eth_conc,0.0,-0.09428004811414026,0.09428004811414026
+172,day-4-afternoon,mixture,controle,"MLP (32, 16)",eth_conc,0.1,0.6760073968155655,-0.5760073968155656
+178,day-4-afternoon,mixture,controle,"MLP (32, 16)",eth_conc,0.1,0.23795923262138652,-0.1379592326213865
+179,day-4-afternoon,mixture,controle,"MLP (32, 16)",eth_conc,1.0,0.9181558437250674,0.08184415627493258
+181,day-4-afternoon,mixture,controle,"MLP (32, 16)",eth_conc,1.0,0.8383985210412561,0.16160147895874388
+153,day-3-morning,air,controle,Linear Regression,eth_conc,0.0,-0.00208751059055734,0.00208751059055734
+154,day-3-morning,acetone,controle,Linear Regression,eth_conc,0.0,0.14275054953113275,-0.14275054953113275
+155,day-3-morning,ethanol,controle,Linear Regression,eth_conc,0.3,0.41940424154148026,-0.11940424154148027
+156,day-3-morning,mixture,controle,Linear Regression,eth_conc,0.1,0.505608112742344,-0.405608112742344
+157,day-3-morning,mixture,controle,Linear Regression,eth_conc,0.3,0.6458896482053429,-0.3458896482053429
+158,day-3-morning,ethanol,controle,Linear Regression,eth_conc,0.1,0.26041595348414504,-0.16041595348414503
+159,day-3-morning,mixture,controle,Linear Regression,eth_conc,0.1,0.37912948643587085,-0.2791294864358709
+160,day-3-morning,acetone,controle,Linear Regression,eth_conc,0.0,0.22308257462927517,-0.22308257462927517
+162,day-3-morning,mixture,controle,Linear Regression,eth_conc,0.1,1.166700907976737,-1.066700907976737
+163,day-3-morning,ethanol,controle,Linear Regression,eth_conc,1.0,1.9956869461920004,-0.9956869461920004
+164,day-3-morning,acetone,controle,Linear Regression,eth_conc,0.0,0.49906681180373935,-0.49906681180373935
+167,day-4-afternoon,acetone,controle,Linear Regression,eth_conc,0.0,-0.09350567745827082,0.09350567745827082
+168,day-4-afternoon,ethanol,controle,Linear Regression,eth_conc,0.1,0.04465540655934297,0.055344593440657036
+169,day-4-afternoon,mixture,controle,Linear Regression,eth_conc,0.3,0.18091882958704675,0.11908117041295324
+171,day-4-afternoon,acetone,controle,Linear Regression,eth_conc,0.0,-0.15117989430248246,0.15117989430248246
+172,day-4-afternoon,mixture,controle,Linear Regression,eth_conc,0.1,0.4356138345372642,-0.33561383453726423
+178,day-4-afternoon,mixture,controle,Linear Regression,eth_conc,0.1,0.28359378304343935,-0.18359378304343935
+179,day-4-afternoon,mixture,controle,Linear Regression,eth_conc,1.0,1.3995700844788839,-0.39957008447888387
+181,day-4-afternoon,mixture,controle,Linear Regression,eth_conc,1.0,1.6895135594502908,-0.6895135594502908

@@ -1,0 +1,5 @@
+{% extends "base.html" %}{% block content %}
+<section class="panel"><h2>Observations et variables</h2><div class="controls"><label>Rechercher <input id="search" type="search"></label><button id="previous">Précédent</button><button id="next">Suivant</button><span id="pagination" aria-live="polite"></span></div><div id="observations"></div></section>
+<section class="panel"><h2>Statistiques et valeurs absentes</h2><p>Les codes sentinelles documentés sont comptés à part et exclus des profils numériques.</p><div id="summary"></div></section>
+<section class="panel"><label>Variable analysée <select id="variable"></select></label><div class="split"><div id="distribution" class="chart"></div><div id="timeline" class="chart"></div></div><div id="matrix" class="chart"></div></section>
+{% endblock %}

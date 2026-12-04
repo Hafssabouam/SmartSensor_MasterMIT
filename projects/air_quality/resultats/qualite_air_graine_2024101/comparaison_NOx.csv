@@ -1,0 +1,14 @@
+modele,RMSE_validation
+Linéaire,169.33347094532195
+MLP 8,135.4074143988791
+MLP 24,161.16827639948335
+MLP 48,161.24978160910726
+Ridge polynomial 2 statique,125.55270765987025
+Ridge polynomial 3 statique,145.64069383861442
+Boosting 3 statique,146.69147835494277
+Boosting 6 statique,176.52259457670544
+ExtraTrees statique,197.54912967808446
+Ridge polynomial 2 dynamique,113.71422932563418
+Boosting 3 dynamique,152.86841760385113
+Boosting 6 dynamique,160.05837190624246
+ExtraTrees dynamique,195.6138218977608

@@ -1,0 +1,493 @@
+{
+  "graine": 2024101,
+  "details": {
+    "CO": {
+      "lineaire": {
+        "R": 0.9171567471009392,
+        "RMSE": 0.6668639639262212,
+        "MAE": 0.5399324155251964,
+        "biais": 0.39031236109302153,
+        "R2": 0.7584054418331263
+      },
+      "mlp": {
+        "R": 0.9143418684460228,
+        "RMSE": 0.5494271659404969,
+        "MAE": 0.35701804343246163,
+        "biais": -0.0032315364327499254,
+        "R2": 0.83600413178393
+      },
+      "ensemble": {},
+      "retenu": "Boosting 3 dynamique",
+      "modele_retenu": {
+        "R": 0.91707067173025,
+        "RMSE": 0.550056360592689,
+        "MAE": 0.35392772824413504,
+        "biais": -0.09718015585761108,
+        "R2": 0.8356283061506065
+      },
+      "neurones": 48,
+      "erreur_validation": {
+        "lineaire": 0.6042868979760666,
+        "mlp": 0.47782215762700014
+      },
+      "observations": {
+        "total": 7344,
+        "apprentissage": 4037,
+        "validation": 1470,
+        "controle": 1837
+      },
+      "valide": false
+    },
+    "C6H6": {
+      "lineaire": {
+        "R": 0.9935554956763548,
+        "RMSE": 2.182425293304258,
+        "MAE": 2.0529789592327163,
+        "biais": 2.0529789592327163,
+        "R2": 0.8869284839893515
+      },
+      "mlp": {
+        "R": 0.9996957768190851,
+        "RMSE": 0.16206635159088106,
+        "MAE": 0.10392044038794453,
+        "biais": 0.006131709827257577,
+        "R2": 0.9993764659802105
+      },
+      "ensemble": {},
+      "retenu": "Ridge polynomial 2 statique",
+      "modele_retenu": {
+        "R": 0.9998677048440267,
+        "RMSE": 0.20873383603436427,
+        "MAE": 0.1766738459220837,
+        "biais": -0.12494149148735495,
+        "R2": 0.998965667546481
+      },
+      "neurones": 8,
+      "erreur_validation": {
+        "lineaire": 0.2657531536495443,
+        "mlp": 0.05445477514757772
+      },
+      "observations": {
+        "total": 8991,
+        "apprentissage": 4945,
+        "validation": 1798,
+        "controle": 2248
+      },
+      "valide": true
+    },
+    "NOx": {
+      "lineaire": {
+        "R": 0.9196840073668816,
+        "RMSE": 137.9477245739963,
+        "MAE": 100.01325730061902,
+        "biais": 93.27850639297309,
+        "R2": 0.5601766890139144
+      },
+      "mlp": {
+        "R": 0.9205960369109751,
+        "RMSE": 118.29594983786495,
+        "MAE": 81.43063895573349,
+        "biais": 65.16186915830176,
+        "R2": 0.6765635865608924
+      },
+      "ensemble": {},
+      "retenu": "Ridge polynomial 2 dynamique",
+      "modele_retenu": {
+        "R": 0.8611635960113037,
+        "RMSE": 112.04520749090344,
+        "MAE": 87.51372341883074,
+        "biais": 33.2160193328741,
+        "R2": 0.7098412100320846
+      },
+      "neurones": 8,
+      "erreur_validation": {
+        "lineaire": 1.351764242392823,
+        "mlp": 1.0809375129290026
+      },
+      "observations": {
+        "total": 7396,
+        "apprentissage": 4066,
+        "validation": 1480,
+        "controle": 1850
+      },
+      "valide": false
+    },
+    "NO2": {
+      "lineaire": {
+        "R": 0.8109971694498423,
+        "RMSE": 57.64420453739252,
+        "MAE": 49.15615511426656,
+        "biais": 48.645863363855604,
+        "R2": -0.2595204241829614
+      },
+      "mlp": {
+        "R": 0.8569976277187655,
+        "RMSE": 57.774932883180696,
+        "MAE": 49.888548855631974,
+        "biais": 49.34807572868432,
+        "R2": -0.2652397060853626
+      },
+      "ensemble": {},
+      "retenu": "Linéaire",
+      "modele_retenu": {
+        "R": 0.8109971694498423,
+        "RMSE": 57.64420453739252,
+        "MAE": 49.15615511426656,
+        "biais": 48.645863363855604,
+        "R2": -0.2595204241829614
+      },
+      "neurones": 48,
+      "erreur_validation": {
+        "lineaire": 0.869653001993562,
+        "mlp": 0.9174857709902636
+      },
+      "observations": {
+        "total": 7393,
+        "apprentissage": 4064,
+        "validation": 1480,
+        "controle": 1849
+      },
+      "valide": false
+    }
+  },
+  "criteres": {
+    "CO": [
+      {
+        "critere": "R sur le bloc de contrôle",
+        "valeur": 0.91707067173025,
+        "exigence": ">= 0.9",
+        "ok": true
+      },
+      {
+        "critere": "RMSE",
+        "valeur": 0.550056360592689,
+        "exigence": "<= 0.5",
+        "ok": false
+      },
+      {
+        "critere": "Gain RMSE vs linéaire",
+        "valeur": 1.2123556997098828,
+        "exigence": ">= 1.05",
+        "ok": true
+      },
+      {
+        "critere": "|biais| / écart-type de y",
+        "valeur": 0.07160868124856874,
+        "exigence": "<= 0.2",
+        "ok": true
+      }
+    ],
+    "C6H6": [
+      {
+        "critere": "R sur le bloc de contrôle",
+        "valeur": 0.9998677048440267,
+        "exigence": ">= 0.9",
+        "ok": true
+      },
+      {
+        "critere": "RMSE",
+        "valeur": 0.20873383603436427,
+        "exigence": "<= 1.5",
+        "ok": true
+      },
+      {
+        "critere": "Gain RMSE vs linéaire",
+        "valeur": 10.455541539249827,
+        "exigence": ">= 1.05",
+        "ok": true
+      },
+      {
+        "critere": "|biais| / écart-type de y",
+        "valeur": 0.019246301727632278,
+        "exigence": "<= 0.2",
+        "ok": true
+      }
+    ],
+    "NOx": [
+      {
+        "critere": "R sur le bloc de contrôle",
+        "valeur": 0.8611635960113037,
+        "exigence": ">= 0.9",
+        "ok": false
+      },
+      {
+        "critere": "RMSE",
+        "valeur": 112.04520749090344,
+        "exigence": "<= 60.0",
+        "ok": false
+      },
+      {
+        "critere": "Gain RMSE vs linéaire",
+        "valeur": 1.231179161189878,
+        "exigence": ">= 1.05",
+        "ok": true
+      },
+      {
+        "critere": "|biais| / écart-type de y",
+        "valeur": 0.15964479242492188,
+        "exigence": "<= 0.2",
+        "ok": true
+      }
+    ],
+    "NO2": [
+      {
+        "critere": "R sur le bloc de contrôle",
+        "valeur": 0.8109971694498423,
+        "exigence": ">= 0.9",
+        "ok": false
+      },
+      {
+        "critere": "RMSE",
+        "valeur": 57.64420453739252,
+        "exigence": "<= 25.0",
+        "ok": false
+      },
+      {
+        "critere": "Gain RMSE vs linéaire",
+        "valeur": 1.0,
+        "exigence": ">= 1.05",
+        "ok": false
+      },
+      {
+        "critere": "|biais| / écart-type de y",
+        "valeur": 0.9468373912053581,
+        "exigence": "<= 0.2",
+        "ok": false
+      }
+    ]
+  },
+  "supervision": {
+    "CO": {
+      "disponible": true,
+      "parametres": {
+        "mu": 0.08583619854862501,
+        "sigma": 0.33975053511217046,
+        "k": 1.0,
+        "h": 223.4212933656269,
+        "z_max": 3.0
+      },
+      "scenarios": {
+        "normal": {
+          "alarme": null,
+          "basculements": 0,
+          "detecte": null
+        },
+        "maintenance": {
+          "alarme": null,
+          "basculements": 54,
+          "detecte": true
+        },
+        "biais": {
+          "alarme": null,
+          "basculements": 1,
+          "detecte": false
+        },
+        "derive": {
+          "alarme": null,
+          "basculements": 0,
+          "detecte": false
+        },
+        "gel": {
+          "alarme": 32,
+          "basculements": 39,
+          "detecte": true
+        }
+      },
+      "n": 71
+    },
+    "C6H6": {
+      "disponible": true,
+      "parametres": {
+        "mu": -0.006818519597574735,
+        "sigma": 0.139218875010032,
+        "k": 1.0,
+        "h": 169.87201497914117,
+        "z_max": 3.0
+      },
+      "scenarios": {
+        "normal": {
+          "alarme": null,
+          "basculements": 0,
+          "detecte": null
+        },
+        "maintenance": {
+          "alarme": null,
+          "basculements": 497,
+          "detecte": true
+        },
+        "biais": {
+          "alarme": 249,
+          "basculements": 416,
+          "detecte": true
+        },
+        "derive": {
+          "alarme": 465,
+          "basculements": 197,
+          "detecte": true
+        },
+        "gel": {
+          "alarme": 180,
+          "basculements": 495,
+          "detecte": true
+        }
+      },
+      "n": 662
+    },
+    "NOx": {
+      "disponible": true,
+      "parametres": {
+        "mu": 17.54232610579642,
+        "sigma": 77.03504050786228,
+        "k": 1.0,
+        "h": 147.9025000137253,
+        "z_max": 3.0
+      },
+      "scenarios": {
+        "normal": {
+          "alarme": null,
+          "basculements": 0,
+          "detecte": null
+        },
+        "maintenance": {
+          "alarme": null,
+          "basculements": 435,
+          "detecte": true
+        },
+        "biais": {
+          "alarme": 192,
+          "basculements": 396,
+          "detecte": true
+        },
+        "derive": {
+          "alarme": 262,
+          "basculements": 317,
+          "detecte": true
+        },
+        "gel": {
+          "alarme": 159,
+          "basculements": 420,
+          "detecte": true
+        }
+      },
+      "n": 579
+    },
+    "NO2": {
+      "disponible": true,
+      "parametres": {
+        "mu": 19.108305490377035,
+        "sigma": 23.9754833124883,
+        "k": 1.0,
+        "h": 225.32621179507993,
+        "z_max": 3.0
+      },
+      "scenarios": {
+        "normal": {
+          "alarme": null,
+          "basculements": 0,
+          "detecte": null
+        },
+        "maintenance": {
+          "alarme": null,
+          "basculements": 435,
+          "detecte": true
+        },
+        "biais": {
+          "alarme": 251,
+          "basculements": 340,
+          "detecte": true
+        },
+        "derive": {
+          "alarme": 352,
+          "basculements": 227,
+          "detecte": true
+        },
+        "gel": {
+          "alarme": 159,
+          "basculements": 420,
+          "detecte": true
+        }
+      },
+      "n": 579
+    }
+  },
+  "sensibilite": {},
+  "valide_par_gaz": {
+    "CO": false,
+    "C6H6": true,
+    "NOx": false,
+    "NO2": false
+  },
+  "valide": false,
+  "lineaire": {
+    "CO": {
+      "R": 0.9171567471009392,
+      "RMSE": 0.6668639639262212,
+      "MAE": 0.5399324155251964,
+      "biais": 0.39031236109302153,
+      "R2": 0.7584054418331263
+    },
+    "C6H6": {
+      "R": 0.9935554956763548,
+      "RMSE": 2.182425293304258,
+      "MAE": 2.0529789592327163,
+      "biais": 2.0529789592327163,
+      "R2": 0.8869284839893515
+    },
+    "NOx": {
+      "R": 0.9196840073668816,
+      "RMSE": 137.9477245739963,
+      "MAE": 100.01325730061902,
+      "biais": 93.27850639297309,
+      "R2": 0.5601766890139144
+    },
+    "NO2": {
+      "R": 0.8109971694498423,
+      "RMSE": 57.64420453739252,
+      "MAE": 49.15615511426656,
+      "biais": 48.645863363855604,
+      "R2": -0.2595204241829614
+    }
+  },
+  "mlp": {
+    "CO": {
+      "R": 0.9143418684460228,
+      "RMSE": 0.5494271659404969,
+      "MAE": 0.35701804343246163,
+      "biais": -0.0032315364327499254,
+      "R2": 0.83600413178393
+    },
+    "C6H6": {
+      "R": 0.9996957768190851,
+      "RMSE": 0.16206635159088106,
+      "MAE": 0.10392044038794453,
+      "biais": 0.006131709827257577,
+      "R2": 0.9993764659802105
+    },
+    "NOx": {
+      "R": 0.9205960369109751,
+      "RMSE": 118.29594983786495,
+      "MAE": 81.43063895573349,
+      "biais": 65.16186915830176,
+      "R2": 0.6765635865608924
+    },
+    "NO2": {
+      "R": 0.8569976277187655,
+      "RMSE": 57.774932883180696,
+      "MAE": 49.888548855631974,
+      "biais": 49.34807572868432,
+      "R2": -0.2652397060853626
+    }
+  },
+  "ensemble": {
+    "CO": {},
+    "C6H6": {},
+    "NOx": {},
+    "NO2": {}
+  },
+  "retenu": {
+    "CO": "Boosting 3 dynamique",
+    "C6H6": "Ridge polynomial 2 statique",
+    "NOx": "Ridge polynomial 2 dynamique",
+    "NO2": "Linéaire"
+  }
+}

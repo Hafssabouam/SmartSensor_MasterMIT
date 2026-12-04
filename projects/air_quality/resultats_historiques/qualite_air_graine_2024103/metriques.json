@@ -1,0 +1,451 @@
+{
+ "graine": 2024103,
+ "blocs": [
+  4061,
+  1477,
+  1846
+ ],
+ "regresseurs": [
+  "PT08.S1(CO)(k-0)",
+  "PT08.S2(NMHC)(k-0)",
+  "PT08.S3(NOx)(k-0)",
+  "PT08.S4(NO2)(k-0)",
+  "PT08.S5(O3)(k-0)",
+  "T(k-0)",
+  "RH(k-0)",
+  "AH(k-0)"
+ ],
+ "neurones": {
+  "erreur_validation": {
+   "2": 0.8405757096632293,
+   "4": 0.7460453614138215,
+   "8": 0.7994694406358844,
+   "11": 0.7611070206133032,
+   "16": 0.6970612318389275,
+   "24": 0.7959746569815893
+  },
+  "retenu": 16
+ },
+ "retenu": "MLP",
+ "erreur_validation": {
+  "Lin\u00e9aire": 0.8369482484070647,
+  "MLP": 0.6970612318389275
+ },
+ "lineaire": {
+  "CO": {
+   "R": 0.9176734445202932,
+   "RMSE": 0.6856945264077945,
+   "MAE": 0.5630012333556145,
+   "biais": 0.4230155362449646
+  },
+  "C6H6": {
+   "R": 0.9924353974944778,
+   "RMSE": 3.0597903410103156,
+   "MAE": 2.8727655664607568,
+   "biais": 2.8727655664607568
+  },
+  "NOx": {
+   "R": 0.9211282882400723,
+   "RMSE": 139.95493711922836,
+   "MAE": 102.91590117854714,
+   "biais": 97.96563274737366
+  },
+  "NO2": {
+   "R": 0.8048068687290348,
+   "RMSE": 58.4812016004989,
+   "MAE": 50.167860438948274,
+   "biais": 49.69784696108644
+  }
+ },
+ "mlp": {
+  "CO": {
+   "R": 0.908344054902725,
+   "RMSE": 0.6178300655542415,
+   "MAE": 0.44365845143514127,
+   "biais": -0.23789382020824426
+  },
+  "C6H6": {
+   "R": 0.9891731942822876,
+   "RMSE": 1.0311331149153402,
+   "MAE": 0.7155016792582629,
+   "biais": -0.17369472820881754
+  },
+  "NOx": {
+   "R": 0.9331695172693132,
+   "RMSE": 81.12807807545566,
+   "MAE": 61.463901989808264,
+   "biais": 30.778238969267175
+  },
+  "NO2": {
+   "R": 0.7893239163491024,
+   "RMSE": 66.06358688148087,
+   "MAE": 57.194313320442326,
+   "biais": 56.15105929202895
+  }
+ },
+ "ensemble": {
+  "CO": {
+   "R": 0.9127269170784813,
+   "RMSE": 0.5915901929627897,
+   "MAE": 0.4112278746687665,
+   "biais": -0.16991753460355774
+  },
+  "C6H6": {
+   "R": 0.9947416990264258,
+   "RMSE": 0.9031078035886538,
+   "MAE": 0.6191732962667881,
+   "biais": -0.19455753130767103
+  },
+  "NOx": {
+   "R": 0.9371981071957686,
+   "RMSE": 110.03309862022046,
+   "MAE": 74.62003633110406,
+   "biais": 67.61029484244408
+  },
+  "NO2": {
+   "R": 0.8101951054374275,
+   "RMSE": 65.2130300345332,
+   "MAE": 56.20178754815812,
+   "biais": 55.73792313419991
+  }
+ },
+ "criteres": {
+  "CO": [
+   {
+    "critere": "R sur le bloc de contr\u00f4le",
+    "valeur": 0.908344054902725,
+    "exigence": ">= 0.9",
+    "ok": true
+   },
+   {
+    "critere": "RMSE",
+    "valeur": 0.6178300655542415,
+    "exigence": "<= 0.5",
+    "ok": false
+   },
+   {
+    "critere": "Gain RMSE vs lin\u00e9aire",
+    "valeur": 1.1098432475808269,
+    "exigence": ">= 1.05",
+    "ok": true
+   },
+   {
+    "critere": "|biais| / \u00e9cart-type de y",
+    "valeur": 0.17516089826879916,
+    "exigence": "<= 0.2",
+    "ok": true
+   }
+  ],
+  "C6H6": [
+   {
+    "critere": "R sur le bloc de contr\u00f4le",
+    "valeur": 0.9891731942822876,
+    "exigence": ">= 0.9",
+    "ok": true
+   },
+   {
+    "critere": "RMSE",
+    "valeur": 1.0311331149153402,
+    "exigence": "<= 1.5",
+    "ok": true
+   },
+   {
+    "critere": "Gain RMSE vs lin\u00e9aire",
+    "valeur": 2.9674057565899585,
+    "exigence": ">= 1.05",
+    "ok": true
+   },
+   {
+    "critere": "|biais| / \u00e9cart-type de y",
+    "valeur": 0.02607252313285517,
+    "exigence": "<= 0.2",
+    "ok": true
+   }
+  ],
+  "NOx": [
+   {
+    "critere": "R sur le bloc de contr\u00f4le",
+    "valeur": 0.9331695172693132,
+    "exigence": ">= 0.9",
+    "ok": true
+   },
+   {
+    "critere": "RMSE",
+    "valeur": 81.12807807545566,
+    "exigence": "<= 60.0",
+    "ok": false
+   },
+   {
+    "critere": "Gain RMSE vs lin\u00e9aire",
+    "valeur": 1.72511096576279,
+    "exigence": ">= 1.05",
+    "ok": true
+   },
+   {
+    "critere": "|biais| / \u00e9cart-type de y",
+    "valeur": 0.14794368553938136,
+    "exigence": "<= 0.2",
+    "ok": true
+   }
+  ],
+  "NO2": [
+   {
+    "critere": "R sur le bloc de contr\u00f4le",
+    "valeur": 0.7893239163491024,
+    "exigence": ">= 0.9",
+    "ok": false
+   },
+   {
+    "critere": "RMSE",
+    "valeur": 66.06358688148087,
+    "exigence": "<= 25.0",
+    "ok": false
+   },
+   {
+    "critere": "Gain RMSE vs lin\u00e9aire",
+    "valeur": 0.8852259521635588,
+    "exigence": ">= 1.05",
+    "ok": false
+   },
+   {
+    "critere": "|biais| / \u00e9cart-type de y",
+    "valeur": 1.1072657773612045,
+    "exigence": "<= 0.2",
+    "ok": false
+   }
+  ]
+ },
+ "sensibilite": {
+  "CO": {
+   "capteur": "PT08.S1(CO)",
+   "gain_modele": 0.22688912807531114,
+   "signe_attendu": 1,
+   "ok": true
+  },
+  "C6H6": {
+   "capteur": "PT08.S2(NMHC)",
+   "gain_modele": 6.427423936975087,
+   "signe_attendu": 1,
+   "ok": true
+  },
+  "NOx": {
+   "capteur": "PT08.S3(NOx)",
+   "gain_modele": -2.2960526038977918,
+   "signe_attendu": -1,
+   "ok": true
+  },
+  "NO2": {
+   "capteur": "PT08.S4(NO2)",
+   "gain_modele": -17.969468166118574,
+   "signe_attendu": 1,
+   "ok": false
+  }
+ },
+ "autocorrelation_residu": {
+  "CO": 0.7693292103920804,
+  "C6H6": 0.7179816879898828,
+  "NOx": 0.6734724995123721,
+  "NO2": 0.8239082275728687
+ },
+ "rappel_pics": {
+  "CO": {
+   "lineaire": 0.5402298850574713,
+   "mlp": 0.8045977011494253
+  },
+  "C6H6": {
+   "lineaire": 0.7741935483870968,
+   "mlp": 0.8709677419354839
+  },
+  "NOx": {
+   "lineaire": 0.0,
+   "mlp": 0.5955056179775281
+  },
+  "NO2": {
+   "lineaire": 0.0,
+   "mlp": 0.0
+  }
+ },
+ "supervision": {
+  "CO": {
+   "calibration": {
+    "mu": 0.009851143974191956,
+    "sigma": 0.337512101453026,
+    "k": 1.0,
+    "h": 258.21773078892454,
+    "z_max": 3.0
+   },
+   "fausse_alarme_nominal": null,
+   "pannes": {
+    "maintenance": {
+     "detectee": true,
+     "delai_ech": 0,
+     "rmse_publie": 0.5001132524788782,
+     "rmse_analyseur_seul": null
+    },
+    "biais": {
+     "detectee": true,
+     "delai_ech": 145,
+     "rmse_publie": 1.1742129009166977,
+     "rmse_analyseur_seul": 1.68756050726513
+    },
+    "derive": {
+     "detectee": true,
+     "delai_ech": 228,
+     "rmse_publie": 1.13840029056196,
+     "rmse_analyseur_seul": 2.342275379961946
+    },
+    "gel": {
+     "detectee": true,
+     "delai_ech": 15,
+     "rmse_publie": 0.5021003056923315,
+     "rmse_analyseur_seul": 1.554900555032575
+    }
+   }
+  },
+  "C6H6": {
+   "calibration": {
+    "mu": -0.10529781136926175,
+    "sigma": 0.5245900093144021,
+    "k": 1.0,
+    "h": 67.82019387677559,
+    "z_max": 3.0
+   },
+   "fausse_alarme_nominal": null,
+   "pannes": {
+    "maintenance": {
+     "detectee": true,
+     "delai_ech": 0,
+     "rmse_publie": 1.2468129475134149,
+     "rmse_analyseur_seul": null
+    },
+    "biais": {
+     "detectee": true,
+     "delai_ech": 43,
+     "rmse_publie": 1.4865234827862133,
+     "rmse_analyseur_seul": 2.6229500465720106
+    },
+    "derive": {
+     "detectee": true,
+     "delai_ech": 97,
+     "rmse_publie": 1.2593646753937535,
+     "rmse_analyseur_seul": 3.3240444512100162
+    },
+    "gel": {
+     "detectee": true,
+     "delai_ech": 15,
+     "rmse_publie": 1.2457928557793767,
+     "rmse_analyseur_seul": 6.990049617191114
+    }
+   }
+  },
+  "NOx": {
+   "calibration": {
+    "mu": 28.741175819513785,
+    "sigma": 68.70051009682598,
+    "k": 1.0,
+    "h": 80.72946965788047,
+    "z_max": 3.0
+   },
+   "fausse_alarme_nominal": null,
+   "pannes": {
+    "maintenance": {
+     "detectee": true,
+     "delai_ech": 0,
+     "rmse_publie": 75.86523491057496,
+     "rmse_analyseur_seul": null
+    },
+    "biais": {
+     "detectee": true,
+     "delai_ech": 51,
+     "rmse_publie": 154.65835991964977,
+     "rmse_analyseur_seul": 343.5025504841298
+    },
+    "derive": {
+     "detectee": true,
+     "delai_ech": 116,
+     "rmse_publie": 101.45663544203524,
+     "rmse_analyseur_seul": 477.221331527517
+    },
+    "gel": {
+     "detectee": true,
+     "delai_ech": 15,
+     "rmse_publie": 77.1774410851568,
+     "rmse_analyseur_seul": 250.0618304740894
+    }
+   }
+  },
+  "NO2": {
+   "calibration": {
+    "mu": 23.95413229923058,
+    "sigma": 26.024590665305748,
+    "k": 1.0,
+    "h": 109.78262252764236,
+    "z_max": 3.0
+   },
+   "fausse_alarme_nominal": 759,
+   "pannes": {
+    "maintenance": {
+     "detectee": true,
+     "delai_ech": 0,
+     "rmse_publie": 76.15370980874862,
+     "rmse_analyseur_seul": null
+    },
+    "biais": {
+     "detectee": true,
+     "delai_ech": 64,
+     "rmse_publie": 93.13369465388091,
+     "rmse_analyseur_seul": 130.12295332652877
+    },
+    "derive": {
+     "detectee": true,
+     "delai_ech": 118,
+     "rmse_publie": 74.4330648628064,
+     "rmse_analyseur_seul": 180.77725758152107
+    },
+    "gel": {
+     "detectee": true,
+     "delai_ech": 15,
+     "rmse_publie": 74.67700879831331,
+     "rmse_analyseur_seul": 65.29333289968298
+    }
+   }
+  }
+ },
+ "amelioration": {
+  "CO": {
+   "rmse_mlp_seul": 0.6178300655542415,
+   "rmse_ensemble": 0.5915901929627897,
+   "rmse_min_graines": 0.5542888920598618,
+   "rmse_max_graines": 0.7112168766966521,
+   "gain": 1.0443548133548965
+  },
+  "C6H6": {
+   "rmse_mlp_seul": 1.0311331149153402,
+   "rmse_ensemble": 0.9031078035886538,
+   "rmse_min_graines": 1.1431496722960182,
+   "rmse_max_graines": 1.7677551215104637,
+   "gain": 1.1417608294579626
+  },
+  "NOx": {
+   "rmse_mlp_seul": 81.12807807545566,
+   "rmse_ensemble": 110.03309862022046,
+   "rmse_min_graines": 107.86228849502821,
+   "rmse_max_graines": 117.68814718683615,
+   "gain": 0.7373061296353149
+  },
+  "NO2": {
+   "rmse_mlp_seul": 66.06358688148087,
+   "rmse_ensemble": 65.2130300345332,
+   "rmse_min_graines": 62.804505015958,
+   "rmse_max_graines": 68.54492805680447,
+   "gain": 1.013042743858049
+  }
+ },
+ "valide_par_gaz": {
+  "CO": false,
+  "C6H6": true,
+  "NOx": false,
+  "NO2": false
+ },
+ "valide": false
+}

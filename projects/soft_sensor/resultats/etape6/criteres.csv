@@ -1,0 +1,5 @@
+﻿Critère;Résultat;Opérateur;Seuil;Verdict
+R;0.960147999758718;>=;0.9;OK
+RMSE (ppm);1.974535901936116;<=;3.0;OK
+RMSE linéaire / RMSE MLP;1.0544167966306783;>=;1.05;OK
+|Biais| / écart-type CO;0.12011571157061117;<=;0.2;OK

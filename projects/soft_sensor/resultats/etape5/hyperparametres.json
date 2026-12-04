@@ -1,0 +1,41 @@
+{
+  "activation": "tanh",
+  "alpha": 0.0001,
+  "batch_size": 64,
+  "beta_1": 0.9,
+  "beta_2": 0.999,
+  "early_stopping": false,
+  "epsilon": 1e-08,
+  "hidden_layer_sizes": [
+    5
+  ],
+  "learning_rate": "constant",
+  "learning_rate_init": 0.004,
+  "loss": "squared_error",
+  "max_fun": 15000,
+  "max_iter": 200,
+  "momentum": 0.9,
+  "n_iter_no_change": 10,
+  "nesterovs_momentum": true,
+  "power_t": 0.5,
+  "random_state": 42,
+  "shuffle": true,
+  "solver": "adam",
+  "tol": 0.0001,
+  "validation_fraction": 0.1,
+  "verbose": false,
+  "warm_start": false,
+  "epoques_max": 400,
+  "patience": 40,
+  "seuil_patience_mse_normalisee": 1e-05,
+  "meilleure_epoque": 4,
+  "epoques_executees": 44,
+  "parametres_ajustes": 81,
+  "tailles_comparees": [
+    5,
+    10,
+    15,
+    20,
+    30
+  ]
+}

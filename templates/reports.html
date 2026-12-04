@@ -1,0 +1,4 @@
+{% extends "base.html" %}{% block content %}
+<section class="panel"><h2>Bibliothèque scientifique</h2><label>Filtrer les fichiers <input id="file-search" type="search"></label><p>Rapports, figures, tableaux et sources issus des archives.</p>{% if key != 'master_mit' %}<p><button id="export" disabled>Exporter les pr?dictions de cette session</button></p>{% endif %}<div id="files" class="file-list"></div></section>
+<section class="panel" id="preview-panel" hidden><h2 id="preview-title">Aperçu</h2><div id="preview"></div></section>
+{% endblock %}
